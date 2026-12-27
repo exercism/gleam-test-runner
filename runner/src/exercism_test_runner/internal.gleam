@@ -312,7 +312,12 @@ pub fn results_to_json(results: List(TestResult)) -> String {
     False -> "pass"
   }
   json.object([
-    #("version", json.int(2)),
+    #(
+      "features",
+      json.object([
+        #("tests", json.array(["results_per_test"], json.string)),
+      ]),
+    ),
     #("status", json.string(status)),
     #("tests", json.array(results, test_result_json)),
   ])

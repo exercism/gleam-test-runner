@@ -1,5 +1,9 @@
 {
-  "version": 2,
+  "features": {
+    "tests": [
+      "results_per_test"
+    ]
+  },
   "status": "error",
   "message": "error: Syntax error\n  ┌─ src/syntax_error.gleam:5:1\n  │\n5 │ }\n  │ ^ I was not expecting this\nFound `}`, expected one of: \n- `]`"
 }

@@ -216,7 +216,12 @@ pub fn results_to_json_pass_test() {
   |> should.equal(
     json.to_string(
       json.object([
-        #("version", json.int(2)),
+        #(
+          "features",
+          json.object([
+            #("tests", json.array(["results_per_test"], json.string)),
+          ]),
+        ),
         #("status", json.string("pass")),
         #(
           "tests",
@@ -266,7 +271,12 @@ pub fn results_to_json_failed_test() {
   |> should.equal(
     json.to_string(
       json.object([
-        #("version", json.int(2)),
+        #(
+          "features",
+          json.object([
+            #("tests", json.array(["results_per_test"], json.string)),
+          ]),
+        ),
         #("status", json.string("fail")),
         #(
           "tests",
@@ -319,7 +329,12 @@ Output was truncated. Please limit to 500 chars"
   |> should.equal(
     json.to_string(
       json.object([
-        #("version", json.int(2)),
+        #(
+          "features",
+          json.object([
+            #("tests", json.array(["results_per_test"], json.string)),
+          ]),
+        ),
         #("status", json.string("pass")),
         #(
           "tests",
