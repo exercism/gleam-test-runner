@@ -113,7 +113,7 @@ echo "${output}"
 
 if [ ! -f "${results_file}" ]; then
   output=$(echo "${output}" | sanitise_gleam_output)
-  jq -n --arg output "${output}" '{features: {tests: ["results_per_test"]}, status: "error", message: $output}' > "${results_file}"
+  jq -n --arg output "${output}" '{version: 2, status: "error", message: $output}' > "${results_file}"
   echo "Compilation contained error, see ${output_dir}/results.json"
   exit 0
 fi

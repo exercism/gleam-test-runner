@@ -1,9 +1,5 @@
 {
-  "features": {
-    "tests": [
-      "results_per_test"
-    ]
-  },
+  "version": 2,
   "status": "fail",
   "tests": [
     {
