@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.0.0 - 2026-12-30
+
+- Updated for current Exercism test runner API.
+
 ## v1.9.0 - 2025-04-27
 
 - Updated for current `gleam_stdlib`.
